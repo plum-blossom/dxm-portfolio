@@ -318,6 +318,134 @@ const projects = [
       "交付 36 例端到端自动化测试，核心流程可回归验证",
     ],
   },
+  {
+    id: 9,
+    title: "低代码搭建平台（全栈 MVP）",
+    personalProject: true,
+    description:
+      "面向后台管理场景的低代码搭建平台：登录后进入项目列表，通过拖拽物料到画布、配置属性与事件，保存页面 Schema 后实时预览，最终可下载可运行的前端工程；后端提供项目、物料与页面 Schema 的持久化与接口服务，跑通从搭建到出码的完整链路。",
+    image: getImage("01-低代码设计器.png", "/project/lowcode"),
+    images: [
+      getImage("01-低代码设计器.png", "/project/lowcode"),
+      getImage("02-设计器与实时预览.png", "/project/lowcode"),
+      getImage("03-项目列表.png", "/project/lowcode"),
+      getImage("04-物料库与属性配置.png", "/project/lowcode"),
+      getImage("05-登录页.png", "/project/lowcode"),
+    ],
+    tags: [
+      "Vue 3",
+      "TypeScript",
+      "Element Plus",
+      "Pinia",
+      "NestJS",
+      "PostgreSQL",
+      "JWT",
+      "SortableJS",
+      "Schema",
+      "ECharts",
+      "AntV G6",
+    ],
+    category: "低代码平台",
+    period: "2026.12",
+    link: "#projects",
+    demoLinks: [
+      {
+        name: "低代码搭建平台",
+        sourceCode: "https://gitee.com/my-front-end-assets/lowcode-platform.git",
+      },
+    ],
+    responsibilities: [
+      "项目与物料管理：项目列表、新建项目、物料库检索与选用",
+      "拖拽设计器：物料拖入画布、画布选中、属性与事件配置、Schema 保存",
+      "实时预览：按 Schema 渲染页面，支持返回设计器与工程下载",
+      "后端服务：登录鉴权、项目与页面 Schema 持久化、前后端接口契约",
+    ],
+    achievements: [
+      "跑通「登录 → 新建项目 → 拖物料 → 存 Schema → 预览 → 下载工程」完整链路",
+      "前后端一体交付，登录态区分可见能力",
+      "物料与属性配置复用组件库的通用能力，可继续扩展物料类型",
+    ],
+  },
+  {
+    id: 10,
+    title: "自研 Vue3 通用组件库",
+    personalProject: true,
+    description:
+      "面向后台管理场景沉淀的 Vue3 通用组件库：表单驱动的表单容器与弹窗、字典标签、文件/图片上传与预览、权限标签等通用组件，配套组件文档站与 API 属性说明，支持字段配置驱动布局与校验，减少重复表单代码。",
+    image: getImage("01-组件库文档站.png", "/project/czui"),
+    images: [
+      getImage("01-组件库文档站.png", "/project/czui"),
+      getImage("02-选择类控件.png", "/project/czui"),
+      getImage("03-日期与开关控件.png", "/project/czui"),
+      getImage("04-复合组表单.png", "/project/czui"),
+      getImage("05-API属性配置.png", "/project/czui"),
+    ],
+    tags: ["Vue 3", "TypeScript", "Element Plus 封装", "Playwright", "组件文档", "SCSS"],
+    category: "组件库",
+    period: "2026",
+    link: "#projects",
+    demoLinks: [
+      {
+        name: "Vue3 通用组件库",
+        sourceCode: "https://gitee.com/my-front-end-assets/cz-ui-web.git",
+      },
+    ],
+    responsibilities: [
+      "表单体系：字段配置驱动的表单容器与弹窗，布局、校验与提交动作集中管理",
+      "通用控件：下拉、单选、按钮组、多选、日期时间、开关、复合组等后台常用控件",
+      "上传与预览：文件/图片上传、图片预览器与上传逻辑封装",
+      "文档建设：组件导航、组件说明与 API 属性表，配套自动化验证用例",
+    ],
+    achievements: [
+      "沉淀一套可跨后台项目复用的通用组件与表单范式",
+      "字段配置驱动布局与校验，降低重复表单开发成本",
+      "文档站可查阅组件用法、Props 与事件说明，便于团队接入",
+    ],
+  },
+  {
+    id: 11,
+    title: "前端工程化资产体系",
+    personalProject: true,
+    description:
+      "把日常后台开发中沉淀的工程化能力按资产体系组织：Monorepo 编排预设、前后端脚手架 CLI、HTTP 封装/缓存/组合式函数/Mock 等核心工具库、后台布局家族与主题令牌，以及代码规范与 Git 提交质量门禁，可在新项目中按需组合复用。",
+    image: getImage("01-工程化体系架构.svg", "/project/infra"),
+    images: [getImage("01-工程化体系架构.svg", "/project/infra")],
+    tags: [
+      "Monorepo",
+      "Turbo",
+      "pnpm",
+      "Node.js",
+      "CLI",
+      "Axios",
+      "ESLint",
+      "Prettier",
+      "Husky",
+      "UnoCSS",
+      "SCSS",
+      "TypeScript",
+    ],
+    category: "工程化基建",
+    period: "2026",
+    link: "#projects",
+    demoLinks: [
+      {
+        name: "前端工程化资产体系",
+        sourceCode: "https://gitee.com/my-front-end-assets/cz-assets.git",
+      },
+    ],
+    responsibilities: [
+      "工程化编排：Monorepo 预设（Turbo + pnpm workspace）统一多包管理",
+      "脚手架：Vue3 后台脚手架、NestJS+Prisma 后端脚手架与全栈模板编排",
+      "核心工具库：HTTP 封装、分区缓存、组合式函数、通用工具与 Mock 内核",
+      "布局与主题：布局内核、后台壳、业务模板与主题令牌",
+      "规范门禁：ESLint/Prettier/Stylelint 与 Husky/Lint-staged/Commitlint",
+    ],
+    achievements: [
+      "形成可复用的前端工程化资产清单，新项目按需组合即可起步",
+      "工具库与布局框架无关，可在不同技术栈场景复用",
+      "统一代码规范与提交工作流，降低协作与长期维护成本",
+    ],
+  },
 ];
 
 // 技能数据
@@ -425,6 +553,8 @@ const skills = [
     description: "CSS代码质量检查",
     image: getImage("stylelint.svg"),
   },
+  { name: "Playwright", icon: "🎭", category: "工程化", description: "端到端自动化测试与回归" },
+  { name: "Monorepo", icon: "🧩", category: "工程化", description: "Turbo + pnpm 多包统一编排" },
   {
     name: "Node.js",
     icon: "🟢",
@@ -434,6 +564,9 @@ const skills = [
   },
   { name: "Express", icon: "🚀", category: "后端", description: "Node.js Web框架", image: getImage("Express.svg") },
   { name: "SQLite", icon: "🗃️", category: "后端", description: "轻量级数据库", image: getImage("sqlite.svg") },
+  { name: "NestJS", icon: "🛠️", category: "后端", description: "Node.js 模块化服务端框架" },
+  { name: "Prisma", icon: "🔗", category: "后端", description: "类型安全的 ORM，数据建模与迁移" },
+  { name: "PostgreSQL", icon: "🐘", category: "后端", description: "关系型数据库" },
   { name: "Git", icon: "📦", category: "工具", description: "代码管理与分支管理", image: getImage("git.svg") },
   {
     name: "VS Code插件开发",
