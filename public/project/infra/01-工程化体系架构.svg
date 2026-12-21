@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0d14"/>
+      <stop offset="1" stop-color="#171226"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="rgba(168,85,247,0.18)"/>
+      <stop offset="1" stop-color="rgba(124,58,237,0.18)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="90" r="180" fill="#7c3aed" opacity="0.12"/>
+  <circle cx="120" cy="600" r="160" fill="#a855f7" opacity="0.10"/>
+
+  <text x="60" y="78" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="700" fill="#ffffff">前端工程化资产体系</text>
+  <text x="60" y="116" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#a1a1aa">Monorepo 编排 · 脚手架 CLI · 核心工具库 · 布局与主题 · 规范质量门禁</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(60,160)">
+    <rect x="0" y="0" width="220" height="70" rx="14" fill="url(#label)"/>
+    <text x="24" y="43" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff">工程化编排</text>
+    <g transform="translate(250,16)">
+      <rect width="170" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Monorepo 预设</text>
+    </g>
+    <g transform="translate(450,16)">
+      <rect width="170" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Turbo 流水线</text>
+    </g>
+    <g transform="translate(650,16)">
+      <rect width="170" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">pnpm Workspace</text>
+    </g>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(60,250)">
+    <rect x="0" y="0" width="220" height="70" rx="14" fill="url(#label)"/>
+    <text x="24" y="43" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff">脚手架 CLI</text>
+    <g transform="translate(250,16)">
+      <rect width="200" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Vue3 后台脚手架</text>
+    </g>
+    <g transform="translate(470,16)">
+      <rect width="220" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">NestJS + Prisma 后端脚手架</text>
+    </g>
+    <g transform="translate(710,16)">
+      <rect width="170" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="20" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">全栈模板编排</text>
+    </g>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(60,340)">
+    <rect x="0" y="0" width="220" height="70" rx="14" fill="url(#label)"/>
+    <text x="24" y="43" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff">核心工具库</text>
+    <g transform="translate(250,16)">
+      <rect width="140" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">HTTP 封装</text>
+    </g>
+    <g transform="translate(410,16)">
+      <rect width="130" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">分区缓存</text>
+    </g>
+    <g transform="translate(560,16)">
+      <rect width="160" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">组合式函数</text>
+    </g>
+    <g transform="translate(740,16)">
+      <rect width="130" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Mock 内核</text>
+    </g>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(60,430)">
+    <rect x="0" y="0" width="220" height="70" rx="14" fill="url(#label)"/>
+    <text x="24" y="43" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff">布局与主题</text>
+    <g transform="translate(250,16)">
+      <rect width="140" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">布局内核</text>
+    </g>
+    <g transform="translate(410,16)">
+      <rect width="130" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">后台壳</text>
+    </g>
+    <g transform="translate(560,16)">
+      <rect width="140" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">业务模板</text>
+    </g>
+    <g transform="translate(720,16)">
+      <rect width="140" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">主题令牌</text>
+    </g>
+  </g>
+
+  <!-- Row 5 -->
+  <g transform="translate(60,520)">
+    <rect x="0" y="0" width="220" height="70" rx="14" fill="url(#label)"/>
+    <text x="24" y="43" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600" fill="#ffffff">规范与质量</text>
+    <g transform="translate(250,16)">
+      <rect width="120" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">ESLint</text>
+    </g>
+    <g transform="translate(390,16)">
+      <rect width="120" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Prettier</text>
+    </g>
+    <g transform="translate(530,16)">
+      <rect width="130" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Stylelint</text>
+    </g>
+    <g transform="translate(680,16)">
+      <rect width="150" height="38" rx="10" fill="url(#chip)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+      <text x="18" y="25" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#e9d5ff">Husky · Commitlint</text>
+    </g>
+  </g>
+</svg>
